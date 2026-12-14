@@ -1,0 +1,6 @@
+{
+  "bleMac": "AA:BB:CC:DD:EE:FF",
+  "blePassword": "16_CHAR_BLE_PASSWORD",
+  "bleAes": "16_CHAR_BLE_AES_KEY",
+  "bleName": "NIU Link EEFF"
+}
