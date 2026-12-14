@@ -1,3 +1,4 @@
+# Every single thing below was created by Gemini.  I have successfully followed it to modify my scooter to disable the ridiculous and annoying alarm function that makes this scooter unusable on public  transport.
 # NIU KQi Dashboard / BLE ECU Firmware Modification & BLE OTA Flasher
 
 Reproducible binary patches, reverse-engineering notes, and a standalone BLE OTA flasher for a Yichip-based NIU KQi scooter dashboard/BLE ECU (`ARM Cortex-M0`, Thumb, load base `0x01010000`, firmware `KAC2FV27` / HW `KAC2FV01`, 87,068 bytes).
